@@ -1,29 +1,8 @@
 # bmako.de robots.txt
 # Last updated: 2026-03-14
 
-# Traditional search engines — full access
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# AI search retrieval bots — ALLOW
-# These fetch pages in real-time when users ask questions
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
+# Search engines and AI retrieval bots (pages fetched live for a user's
+# question) are allowed by the default group at the end.
 
 # AI training crawlers — BLOCK
 # These scrape content for model training datasets
