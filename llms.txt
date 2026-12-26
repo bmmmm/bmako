@@ -32,12 +32,5 @@
 ## Seiten
 
 - [Startseite](https://bmako.de/): Übersicht aller Leistungen, Über mich, Referenzen und Kontakt
-- [Apple-Beratung Bonn](https://bmako.de/apple-beratung-bonn.html): Mac, iPhone, iPad und iCloud – Einrichtung, Migration, Support
-- [KI-Beratung Bonn](https://bmako.de/ki-beratung-bonn.html): KI-Tools, Automatisierung und Potenzialanalyse
-- [Microsoft 365 Bonn](https://bmako.de/microsoft-365-bonn.html): Teams, SharePoint und Azure
-- [Datenschutz & Selfhosting](https://bmako.de/datenschutz-selfhosting.html): Datenhoheit und Privatsphäre
-- [SmartHome Bonn](https://bmako.de/smarthome-beratung-bonn.html): Heimautomatisierung, optional ohne Cloud
-- [IT-Beratung für Vereine](https://bmako.de/it-beratung-vereine.html): IT und Digitalisierung für Vereine und Kleingewerbe
-- [Workshops Bonn](https://bmako.de/workshops-bonn.html): Schulungen zu KI, Cloud und Datenschutz
 - [Impressum](https://bmako.de/impressum.html): Impressum und Kontaktdaten
 - [Datenschutz](https://bmako.de/datenschutz.html): Datenschutzerklärung
