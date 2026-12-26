@@ -81,7 +81,6 @@
 
     window.themeManager = {
         toggleTheme: toggleTheme,
-        getCurrentTheme: getCurrentTheme,
         applyThemeVisuals: applyThemeVisuals
     };
 })();

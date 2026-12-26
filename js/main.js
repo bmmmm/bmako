@@ -265,12 +265,6 @@ function setupBackToTop() {
         if (ring) {
             ring.style.strokeDashoffset = String(circ - (pct * circ));
         }
-
-        // Light mode sync
-        if (window.themeManager) {
-            var isLight = window.themeManager.getCurrentTheme() === 'light';
-            btn.classList.toggle('light-mode', isLight);
-        }
     }
 
     // rAF-throttle: coalesce scroll bursts (esp. 120 Hz) into one DOM update per frame.
@@ -289,13 +283,6 @@ function setupBackToTop() {
 
     // Run once to set initial state
     onScroll();
-
-    // Set initial accent color
-    requestAnimationFrame(function () {
-        if (ring) {
-            ring.style.stroke = getComputedStyle(document.body).getPropertyValue('--accent').trim();
-        }
-    });
 }
 
 /* ── BFCache support ──────────────────────────────────────────── */
