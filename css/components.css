@@ -93,12 +93,6 @@
     perspective: 1200px;
 }
 
-/* Clean edge fade — no blurred backdrop, just solid gradients into bg */
-.hero-banner-backdrop { display: none; }
-.hero-banner-vignette { display: none; }
-
-/* Bottom fade into content */
-
 /* Flip mechanic */
 .hero-banner-flipper {
     position: relative;
@@ -416,13 +410,9 @@ html.is-apple .imessage-btn { display: inline-flex; }
 
 /* Light theme adjustments for about */
 [data-theme="light"] .about-section .about-card-label { color: var(--accent); }
-[data-theme="light"] .about-section .about-text span { color: var(--text-secondary); }
-[data-theme="light"] .about-section .about-location { color: var(--text-secondary); }
 
 @media (prefers-color-scheme: light) {
     :root:not([data-theme="dark"]):not([data-theme="light"]) .about-section .about-card-label { color: var(--accent); }
-    :root:not([data-theme="dark"]):not([data-theme="light"]) .about-section .about-text span { color: var(--text-secondary); }
-    :root:not([data-theme="dark"]):not([data-theme="light"]) .about-section .about-location { color: var(--text-secondary); }
 }
 
 .about-location {
@@ -599,33 +589,6 @@ a.ref-tag:hover { color: var(--accent-hover); text-decoration: none; }
 .contact-btn:hover {
     background: var(--btn-bg-hover);
     transform: scale(1.02);
-}
-
-/* Email reveal */
-.email-reveal {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5rem;
-    margin-top: 24px;
-}
-
-.protected-email {
-    font-family: ui-monospace, "SF Mono", "Fira Code", monospace;
-    font-size: 17px;
-    color: var(--text) !important;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.protected-email:hover {
-    color: var(--accent) !important;
-    text-decoration: none;
-}
-
-.email-hint {
-    font-size: 13px;
-    color: var(--text-secondary);
 }
 
 /* ── Footer ──────────────────────────────────────────────────── */
@@ -822,11 +785,6 @@ html.js-ready .fade-in.visible {
 .legal-page li { margin-bottom: 6px; }
 .legal-page a { color: var(--accent); }
 .legal-page a:hover { color: var(--accent-hover); }
-
-.legal-at {
-    color: var(--text-secondary);
-    font-size: 0.85em;
-}
 
 .legal-meta {
     margin-top: 40px;
@@ -1077,5 +1035,4 @@ html.js-ready .fade-in.visible {
     .ref-item { flex-direction: column; gap: 8px; }
     .ref-tag { margin-left: 48px; }
     .service-section { min-height: auto; padding: 60px 24px; }
-    .email-reveal { flex-direction: column; gap: 8px; }
 }
