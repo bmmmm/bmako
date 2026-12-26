@@ -258,7 +258,7 @@
 }
 
 /* iMessage button — only visible on Apple devices.
-   Visibility is toggled by <html class="is-apple"> set by an inline script in <head>.
+   Visibility is toggled by <html class="is-apple"> set by js/theme.js.
    Both display rules carry an html-prefix so their specificity (0,1,1 / 0,2,1)
    beats .contact-btn (0,1,0) — otherwise source-order would let .contact-btn win
    for the contact-section button which carries .contact-btn .imessage-btn together. */
@@ -296,9 +296,8 @@ html.is-apple .imessage-btn { display: inline-flex; }
     justify-content: center;
 }
 
-/* Background alternation via explicit .bg-alt class on the HTML section.
-   Previous nth-child(odd/even) was fragile: adding any sibling section in <main>
-   would flip the entire pattern. */
+/* Background alternation via explicit .bg-alt class on the HTML section, not
+   nth-child: a new sibling section in <main> would flip the entire pattern. */
 .service-section { background: var(--bg); }
 .service-section.bg-alt { background: var(--bg-alt); }
 
