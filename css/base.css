@@ -67,12 +67,13 @@
 :root {
     --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
             system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --nav-height: 48px;
 }
 
 html {
     scroll-behavior: smooth;
-    /* Offset anchor jumps so they land below the fixed top-nav (44px) + breathing room */
-    scroll-padding-top: 56px;
+    /* Offset anchor jumps so they land below the fixed top-nav + breathing room */
+    scroll-padding-top: calc(var(--nav-height) + 8px);
     font-size: 16px;
 }
 

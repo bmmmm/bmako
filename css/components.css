@@ -9,7 +9,7 @@
     backdrop-filter: saturate(180%) blur(20px);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
     border-bottom: 1px solid var(--border);
-    height: 48px;
+    height: var(--nav-height);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -53,7 +53,7 @@
     font-weight: 400;
     letter-spacing: -0.01em;
     line-height: 1.4;
-    margin-top: 44px;
+    margin-top: var(--nav-height);
     min-height: 44px;
 }
 
